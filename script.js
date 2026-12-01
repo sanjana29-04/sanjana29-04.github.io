@@ -77,6 +77,24 @@
     sections.forEach((sec) => observer.observe(sec));
   }
 
+  // Hero interactive code tabs
+  const codeTabs = document.querySelectorAll('.code-tab');
+  const codePanels = document.querySelectorAll('.code-panel');
+
+  codeTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const target = tab.dataset.tab;
+      codeTabs.forEach((btn) => {
+        const active = btn === tab;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+      codePanels.forEach((panel) => {
+        panel.classList.toggle('active', panel.dataset.panel === target);
+      });
+    });
+  });
+
   // Project category filtering
   const filterBtns = document.querySelectorAll('.filter-btn');
   const projectCards = document.querySelectorAll('.project-card');

@@ -154,6 +154,79 @@
             </a>
           </div>
         </div>
+
+        <!-- Java Backend Code Preview Card -->
+        <aside class="code-card" aria-label="Java Backend Code Showcase">
+          <div class="code-card-header">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="code-tabs" role="tablist" aria-label="Backend Code Snippets">
+              <button class="code-tab active" role="tab" aria-selected="true" data-tab="rest">
+                BookingController.java
+              </button>
+              <button class="code-tab" role="tab" aria-selected="false" data-tab="jdbc">
+                BookingDaoJdbc.java
+              </button>
+              <button class="code-tab" role="tab" aria-selected="false" data-tab="profile">
+                developer.json
+              </button>
+            </div>
+          </div>
+
+          <div class="code-body">
+            <pre class="code-panel active" data-panel="rest"><code><span class="kw">@RestController</span>
+<span class="kw">@RequestMapping</span>(<span class="str">"/api/v1/bookings"</span>)
+<span class="kw">public class</span> <span class="cls">BookingController</span> {
+
+  <span class="kw">private final</span> <span class="cls">BookingService</span> bookingService;
+
+  <span class="kw">public</span> <span class="cls">BookingController</span>(<span class="cls">BookingService</span> bookingService) {
+    <span class="kw">this</span>.bookingService = bookingService;
+  }
+
+  <span class="kw">@PostMapping</span>
+  <span class="kw">@ResponseStatus</span>(<span class="cls">HttpStatus</span>.<span class="num">CREATED</span>)
+  <span class="kw">public void</span> confirmBooking(<span class="kw">@RequestBody</span> <span class="cls">BookingRequest</span> req) {
+    bookingService.confirmSeat(req);
+  }
+}</code></pre>
+
+            <pre class="code-panel" data-panel="jdbc"><code><span class="kw">public class</span> <span class="cls">BookingDaoJdbc</span> {
+
+  <span class="kw">public void</span> saveBooking(<span class="kw">int</span> userId, <span class="kw">int</span> showId, <span class="cls">String</span> seat)
+      <span class="kw">throws</span> <span class="cls">SQLException</span> {
+    <span class="cls">String</span> sql = <span class="str">"INSERT INTO bookings (user_id, show_id, seat_no) "</span>
+               + <span class="str">"VALUES (?, ?, ?)"</span>;
+
+    <span class="kw">try</span> (<span class="cls">Connection</span> con = <span class="cls">DataSourceUtil</span>.getConnection();
+         <span class="cls">PreparedStatement</span> ps = con.prepareStatement(sql)) {
+      ps.setInt(<span class="num">1</span>, userId);
+      ps.setInt(<span class="num">2</span>, showId);
+      ps.setString(<span class="num">3</span>, seat);
+      ps.executeUpdate();
+    }
+  }
+}</code></pre>
+
+            <pre class="code-panel" data-panel="profile"><code>{
+  <span class="str">"name"</span>: <span class="str">"Sanjana Sandeep Shirodkar"</span>,
+  <span class="str">"degree"</span>: <span class="str">"B.E. Computer Science &amp; Engineering (2026)"</span>,
+  <span class="str">"cgpa"</span>: <span class="num">8.72</span>,
+  <span class="str">"coreStack"</span>: [
+    <span class="str">"Core Java"</span>, <span class="str">"Spring Boot"</span>, <span class="str">"REST API"</span>,
+    <span class="str">"JDBC"</span>, <span class="str">"Hibernate / JPA"</span>, <span class="str">"MySQL"</span>
+  ],
+  <span class="str">"internship"</span>: <span class="str">"JSpider Bangalore (Jan 2026 – May 2026)"</span>,
+  <span class="str">"certifications"</span>: [<span class="str">"Cloud Computing"</span>, <span class="str">"ML Foundation"</span>]
+}</code></pre>
+          </div>
+
+          <div class="code-card-footer">
+            <span>Spring Boot · REST API · JDBC</span>
+            <span class="badge-live">HTTP 201 CREATED</span>
+          </div>
+        </aside>
       </div>
     </section>
 
