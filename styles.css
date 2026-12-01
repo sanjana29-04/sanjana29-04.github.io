@@ -363,7 +363,8 @@ ul {
 .hero {
   position: relative;
   overflow: hidden;
-  padding: 4.25rem 0 4.5rem;
+  padding: 4.25rem 0 4.25rem;
+  border-bottom: 1px solid var(--border);
 }
 
 .hero-backdrop {
@@ -382,9 +383,8 @@ ul {
 .hero-grid {
   position: relative;
   display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
-  gap: 2.5rem;
-  align-items: center;
+  grid-template-columns: 1fr;
+  max-width: 820px;
 }
 
 .status-pill {
