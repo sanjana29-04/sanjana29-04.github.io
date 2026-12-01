@@ -864,9 +864,10 @@ ul {
 }
 
 .project-summary {
-  margin: 0 0 0.9rem;
+  margin: 0 0 1.15rem;
   font-size: 0.94rem;
   color: var(--text-muted);
+  flex-grow: 1;
 }
 
 .project-bullets {
