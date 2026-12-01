@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjana Sandeep Shirodkar — Resume (Java Developer)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #334155;
+      --navy: #1e3a8a;
+      --border: #cbd5e1;
+      --bg: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.48;
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    .toolbar {
+      max-width: 850px;
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .toolbar-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid #94a3b8;
+      background: #ffffff;
+      color: var(--ink);
+    }
+
+    .toolbar-btn-primary {
+      background: #1d4ed8;
+      border-color: #1d4ed8;
+      color: #ffffff;
+    }
+
+    .resume-sheet {
+      max-width: 850px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 2.25rem 2.5rem;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+      border-radius: 6px;
+    }
+
+    .resume-header h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.75rem;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    .contact-line {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .contact-line a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .contact-line a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-top: 1.05rem;
+    }
+
+    h2 {
+      margin: 0 0 0.45rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--navy);
+      border-bottom: 1.5px solid var(--navy);
+      padding-bottom: 0.2rem;
+    }
+
+    p {
+      margin: 0 0 0.4rem;
+      font-size: 0.9rem;
+    }
+
+    .skills-list p {
+      margin: 0.28rem 0;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.55rem;
+      margin-bottom: 0.25rem;
+      font-size: 0.92rem;
+    }
+
+    .entry-head strong {
+      color: var(--ink);
+    }
+
+    .entry-tech {
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 0.2rem 0 0.45rem;
+      padding-left: 1.2rem;
+      font-size: 0.88rem;
+    }
+
+    li + li {
+      margin-top: 0.2rem;
+    }
+
+    .edu-row {
+      margin: 0.35rem 0;
+      font-size: 0.9rem;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .resume-sheet {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0.4in 0.5in;
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .resume-sheet {
+        padding: 1.4rem 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="toolbar-btn">← Back to Portfolio</a>
+    <button type="button" class="toolbar-btn toolbar-btn-primary" onclick="window.print()">
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <article class="resume-sheet">
+    <header class="resume-header">
+      <h1>Sanjana Sandeep Shirodkar</h1>
+      <p class="contact-line">
+        8971843122 | <a href="mailto:sanjanashirodkar47@gmail.com">sanjanashirodkar47@gmail.com</a>
+      </p>
+      <p class="contact-line">
+        <a href="https://www.linkedin.com/in/sanjana-shirodkar2911" target="_blank" rel="noopener noreferrer">
+          linkedin.com/in/sanjana-shirodkar2911
+        </a>
+        |
+        <a href="https://github.com/sanjana29-04" target="_blank" rel="noopener noreferrer">
+          github.com/sanjana29-04
+        </a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Computer Science and Engineering graduate (B.E., 2026) who completed a Java Full Stack Development
+        Internship at JSpider, with hands-on experience in Core Java, Spring Boot, REST APIs, JDBC,
+        Hibernate, MySQL, HTML, and CSS. Built multiple full-stack web applications and collaborated with
+        a development team on frontend and backend integration. Seeking an entry-level Java Developer or
+        Full Stack Developer role at an enterprise technology organization.
+      </p>
+    </section>
+
+    <section class="skills-list">
+      <h2>Technical Skills</h2>
+      <p>
+        <strong>Java Concepts:</strong> Core Java, OOP Concepts (Inheritance, Polymorphism, Abstraction,
+        Encapsulation), Logical Programming, Exception Handling
+      </p>
+      <p>
+        <strong>Backend &amp; Frameworks:</strong> Spring Boot, REST API (RESTful Web Services), JDBC,
+        MVC Architecture, Hibernate, JPA
+      </p>
+      <p>
+        <strong>Frontend:</strong> HTML5, CSS3, JavaScript
+      </p>
+      <p>
+        <strong>Database:</strong> SQL, MySQL, DBMS, Joins, Subqueries
+      </p>
+      <p>
+        <strong>Tools:</strong> GitHub, Maven, Eclipse IDE, VS Code, MySQL Workbench, XAMPP, Edit Plus
+      </p>
+    </section>
+
+    <section>
+      <h2>Internship</h2>
+      <div class="entry-head">
+        <span><strong>Java Full Stack Development Intern</strong> | JSpider, Bangalore</span>
+        <span>Jan 2026 – May 2026</span>
+      </div>
+      <ul>
+        <li>
+          Completed a Java Full Stack Development Internship, developing web applications using Core Java,
+          Spring Boot, REST APIs, JDBC, MySQL, HTML, and CSS.
+        </li>
+        <li>
+          Built and integrated RESTful backend services and JDBC/ORM database operations using MVC
+          architecture alongside frontend components.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="entry-head">
+        <span>
+          <strong>Movie Ticket Booking System</strong>
+          <span class="entry-tech">| Spring Boot, REST API, Hibernate, JPA, JDBC, Thymeleaf, HTML, CSS, JavaScript, MySQL/PostgreSQL</span>
+        </span>
+      </div>
+      <ul>
+        <li>
+          Developed a full-stack web application to simplify online movie ticket booking using Spring Boot,
+          RESTful APIs, and MVC architecture.
+        </li>
+        <li>Implemented user registration and login so users can securely access the booking system.</li>
+        <li>Built features for browsing movies, selecting theatres and seats, and confirming bookings.</li>
+        <li>Used Hibernate, JPA, and JDBC for relational data persistence and Thymeleaf with HTML, CSS, and JavaScript for the UI.</li>
+      </ul>
+
+      <div class="entry-head">
+        <span>
+          <strong>EduVerse-AI</strong>
+          <span class="entry-tech">| Next.js, React, TypeScript, Tailwind CSS, Supabase, Vercel</span>
+        </span>
+      </div>
+      <ul>
+        <li>Developed an AI-powered educational platform providing personalized assistance and productivity tools for students and teachers.</li>
+        <li>Integrated AI-based chat support and built role-based dashboards for students and teachers.</li>
+        <li>Built integrated tools including a calculator, notes manager, timer, exam planner, and class management features.</li>
+        <li>Implemented secure authentication and real-time data synchronization.</li>
+      </ul>
+
+      <div class="entry-head">
+        <span>
+          <strong>Dairy Farm Product Management System</strong>
+          <span class="entry-tech">| HTML, CSS, JavaScript, PHP, MySQL, XAMPP</span>
+        </span>
+      </div>
+      <ul>
+        <li>Built a web-based application to simplify and automate the management of dairy shop operations.</li>
+        <li>Enabled administrators to manage products, categories, and companies and generate invoices.</li>
+        <li>Implemented real-time inventory tracking, detailed sales reports, user authentication, and profile management.</li>
+      </ul>
+
+      <div class="entry-head">
+        <span>
+          <strong>Web Application with User Authentication</strong>
+          <span class="entry-tech">| Java, JDBC, HTML, CSS, JavaScript, PHP, MySQL, XAMPP</span>
+        </span>
+      </div>
+      <ul>
+        <li>Developed a personal portfolio web application where users can register, log in, and manage their profiles securely.</li>
+        <li>Designed a responsive, user-friendly interface to showcase projects, skills, and achievements.</li>
+        <li>Implemented authentication, profile management, and JDBC/MySQL-backed data handling for security.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p class="edu-row">
+        <strong>Bachelor of Engineering (B.E.) – Computer Science and Engineering</strong><br />
+        Government Engineering College Karwar | 2022 – 2026 | CGPA: 8.72/10
+      </p>
+      <p class="edu-row">
+        <strong>Pre-University (Science – PCMB)</strong>, Government PU College | 2019 – 2021 | CGPA: 9.02/10 (85.66%)
+      </p>
+      <p class="edu-row">
+        <strong>SSLC</strong>, St Michael's Convent High School | 2019 | CGPA: 9.63/10 (91.52%)
+      </p>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul>
+        <li>Machine Learning Foundation Certification – Infosys Springboard</li>
+        <li>Cloud Computing – Infosys Springboard</li>
+        <li>Diploma in Computer Application – Infosoft Computer Education</li>
+      </ul>
+    </section>
+  </article>
+</body>
+</html>
